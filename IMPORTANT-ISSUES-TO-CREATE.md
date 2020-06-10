@@ -11,3 +11,6 @@ Welcome to the ProjectReact wiki!
 - **change tags DATABASE, NAME COLLECTION, FILETYPE AND FILENAME (PATH FILE NAME, WILL BE ON PROYECT FOLFER)**
 
 mongoimport --host AppsCluster-shard-0/appscluster-shard-00-00-ux9qy.mongodb.net:27017,appscluster-shard-00-01-ux9qy.mongodb.net:27017,appscluster-shard-00-02-ux9qy.mongodb.net:27017 --ssl --username user --password <PASSWORD> --authenticationDatabase admin --db <DATABASE> --collection <COLLECTION> --type <FILETYPE> --file <FILENAME>
+
+* run app server side
+** on another tab terminal with **node server**
